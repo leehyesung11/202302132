@@ -1,6 +1,13 @@
 import streamlit as st
 
-st.title("🎈 My new app")
-st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
-)
+st.title("🍽️ 점심 메뉴 추천 웹")
+
+st.header("점심의 정의")
+st.write("""
+점심은 하루 중 가장 중요한 식사 중 하나입니다. 점심은 아침 식사 후 오전 동안 소비된 에너지를 보충하고, 오후 활동을 위한 영양을 공급합니다.
+건강한 점심은 균형 잡힌 영양소를 포함하며, 단백질, 탄수화물, 지방, 비타민, 미네랄 등을 적절히 섭취하는 것이 좋습니다.
+또한, 점심은 사회적 상호작용의 기회가 되기도 하며, 스트레스를 줄이고 생산성을 높이는 역할을 합니다.
+""")
+
+st.write("---")
+st.write("더 많은 카테고리나 메뉴를 추가하고 싶으시면 알려주세요!")
